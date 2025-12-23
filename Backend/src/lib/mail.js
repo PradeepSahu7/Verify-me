@@ -9,15 +9,15 @@ export const sendEmail =  (signupEmail,verificationCode,template)=>{
         host:"smtp.gmail.com", // Gmail SMTP server
         port: 587,
         auth: {
-          user: "albedosucrose642@gmail.com", // generated ethereal user
-          pass: "jhhzbjkkafysnhad" // generated ethereal password
+          user: process.env.user, // generated ethereal user
+          pass: process.env.password // generated ethereal password
           
 
         }
       });
 
       const mailOptions ={
-        from: "albedosucrose642@gmail.com", // sender address
+        from: process.env.user, // sender address
         to: signupEmail, // list of receivers
         subject: "Test Email", // Subject line
         text: "Hello, this is a test email sent using Nodemailer with Gmail.", // plain text body
@@ -48,15 +48,15 @@ export const sendEmail =  (signupEmail,verificationCode,template)=>{
         host:"smtp.gmail.com", // Gmail SMTP server
         port: 587,
         auth: {
-          user: "albedosucrose642@gmail.com", // generated ethereal user
-          pass: "jhhzbjkkafysnhad" // generated ethereal password
+          user: process.env.user, // generated ethereal user
+          pass: process.env.password // generated ethereal password
           
 
         }
       });
 
       const mailOptions ={
-        from: "albedosucrose642@gmail.com", // sender address
+        from: process.env.user, // sender address
         to: email, // list of receivers
         subject: "Test Email", // Subject line
         text: "Hello, this is a test email sent using Nodemailer with Gmail.", // plain text body
@@ -87,15 +87,15 @@ export const sendEmail =  (signupEmail,verificationCode,template)=>{
         host:"smtp.gmail.com", // Gmail SMTP server
         port: 587,
         auth: {
-          user: "albedosucrose642@gmail.com", // generated ethereal user
-          pass: "jhhzbjkkafysnhad" // generated ethereal password
+          user: process.env.user, // generated ethereal user
+          pass: process.env.password // generated ethereal password
           
 
         }
       });
 
       const mailOptions ={
-        from: "albedosucrose642@gmail.com", // sender address
+        from: process.env.user, // sender address
         to: email, // list of receivers
         subject: "Test Email", // Subject line
         text: "Reset Your Password.", // plain text body
@@ -129,15 +129,15 @@ export const sendEmail =  (signupEmail,verificationCode,template)=>{
         host:"smtp.gmail.com", // Gmail SMTP server
         port: 587,
         auth: {
-          user: "albedosucrose642@gmail.com", // generated ethereal user
-          pass: "jhhzbjkkafysnhad" // generated ethereal password
+          user: process.env.user, // generated ethereal user
+          pass: process.env.password // generated ethereal password
           
 
         }
       });
 
       const mailOptions ={
-        from: "albedosucrose642@gmail.com", // sender address
+        from: process.env.user, // sender address
         to: email, // list of receivers
         subject: "Test Email", // Subject line
         text: "Password Reset Successfully .", // plain text body
